@@ -17,7 +17,9 @@ html{
 #home{
     text-align: center;
 }
-
+#home-score, #away-score{
+    overflow-x: hidden;
+}
 #away{
     text-align: center;
 }
