@@ -13,7 +13,7 @@ function addTwoHome() {
     document.getElementById("home-score").textContent = initialHome
 }
 function addThreeHome() {
-    initialHome += 3
+    initialHome = initialHome + 3
     document.getElementById("home-score").textContent = initialHome
 }
 

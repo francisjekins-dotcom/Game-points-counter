@@ -17,7 +17,9 @@ html{
 #home{
     text-align: center;
 }
-
+#home-score, #away-score{
+    overflow-x: hidden;
+}
 #away{
     text-align: center;
 }
@@ -33,7 +35,7 @@ p{
     width: 250px;
     background: black;
     border-radius: 5px;
-    color: red;
+    color: rgba(255, 0, 0, 0.801);
     font-size: 18rem;
     text-align: right;
     align-content: center;
@@ -64,5 +66,5 @@ button{
     align-items: center;
 }
 .reset button {
-    color: darkred;
+    color: rgb(255, 2, 2);
 }
